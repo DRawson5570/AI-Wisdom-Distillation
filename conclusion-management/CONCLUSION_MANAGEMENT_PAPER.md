@@ -2,7 +2,7 @@
 
 **D. Rawson¹ and Claude Opus 4.6²**
 
-¹ Independent researcher, Anderson's Automotive  
+¹ Independent researcher, D. Rawson  
 ² Anthropic, acting as co-designer and co-investigator (Session S001 subject and subsequent session researcher/analyst)
 
 **Date:** March 16, 2026 (revised March 17, 2026)  
